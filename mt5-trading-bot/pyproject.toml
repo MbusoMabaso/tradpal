@@ -1,0 +1,22 @@
+[tool]
+name = "mt5-trading-bot"
+version = "0.1.0"
+description = "A trading bot application using the MetaTrader 5 library."
+authors = ["Your Name <youremail@example.com>"]
+license = "MIT"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[project]
+dependencies = [
+    "MetaTrader5",
+    "Flask",
+    "requests",
+    "pandas",
+    "numpy"
+]
+
+[tool.poetry.scripts]
+start = "src.main:main"

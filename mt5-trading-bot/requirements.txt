@@ -1,0 +1,6 @@
+MetaTrader5
+Flask
+requests
+pandas
+numpy
+pytest

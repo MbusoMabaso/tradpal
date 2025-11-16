@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MT5 Trading Bot Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>MT5 Trading Bot Dashboard</h1>
+    </header>
+    <main>
+        <section id="asset-info">
+            <h2>Asset Information</h2>
+            <div id="asset-details">
+                <!-- Asset details will be populated here -->
+            </div>
+        </section>
+        <section id="trade-execution">
+            <h2>Execute Trade</h2>
+            <form id="trade-form">
+                <label for="asset">Asset:</label>
+                <input type="text" id="asset" name="asset" required>
+                <label for="action">Action:</label>
+                <select id="action" name="action" required>
+                    <option value="buy">Buy</option>
+                    <option value="sell">Sell</option>
+                </select>
+                <button type="submit">Execute Trade</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 MT5 Trading Bot</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
